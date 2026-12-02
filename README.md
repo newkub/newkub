@@ -5,8 +5,8 @@
 <!-- START COMMIT LIST -->
 | Commit | Repository | Message | Time |
 |:-------|:-----------|:--------|-----:|
-| [`d011138`](https://github.com/newkub/newkub/commit/d011138f9fdf2cca0e54062c9de490877dbf820e) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 15 hours ago |
-| [`d5b1e1b`](https://github.com/newkub/dotfiles/commit/d5b1e1b99119e86937a087a734007cbb590c2b49) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited ~/.claude/CLAUDE.md, ~/.codex/AGENTS.md, ~/.codex/... | 16 hours ago |
+| [`2deab4a`](https://github.com/newkub/dotfiles/commit/2deab4ab7e85cfe7686efb722097aa50ef9b443e) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited ~/.claude/CLAUDE.md, ~/.codex/AGENTS.md, amp/AGENT... | 14 hours ago |
+| [`6544d2f`](https://github.com/newkub/newkub/commit/6544d2ff13a3eb9046abd28d77a9ce10e2e70d3f) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 21 hours ago |
 | [`7e5e6c4`](https://github.com/newkub/tsx-run/commit/7e5e6c4c14ade39c9fa8e72f6289b1cf774c6128) | [newkub/tsx-run](https://github.com/newkub/tsx-run) | fix: hand off to Node for solid-refresh HMR, spawn browse... | 2 weeks ago |
 | [`eac2fe5`](https://github.com/newkub/gen-password/commit/eac2fe5fc0dc6e7ebbd3e8ff91f9ea0176e035c4) | [newkub/gen-password](https://github.com/newkub/gen-password) | feat: lottery-style reel animation, monochrome rolling st... | 2 weeks ago |
 | [`6dda02a`](https://github.com/newkub/cloud/commit/6dda02af3b49169a01332d62c16505dcad39d3d2) | [newkub/cloud](https://github.com/newkub/cloud) | chore: update paths after drive D regroup | 3 weeks ago |
