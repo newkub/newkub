@@ -5,13 +5,10 @@
 <!-- START COMMIT LIST -->
 | Commit | Repository | Message | Time |
 |:-------|:-----------|:--------|-----:|
-| [`2deab4a`](https://github.com/newkub/dotfiles/commit/2deab4ab7e85cfe7686efb722097aa50ef9b443e) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited ~/.claude/CLAUDE.md, ~/.codex/AGENTS.md, amp/AGENT... | 14 hours ago |
-| [`6544d2f`](https://github.com/newkub/newkub/commit/6544d2ff13a3eb9046abd28d77a9ce10e2e70d3f) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 21 hours ago |
-| [`7e5e6c4`](https://github.com/newkub/tsx-run/commit/7e5e6c4c14ade39c9fa8e72f6289b1cf774c6128) | [newkub/tsx-run](https://github.com/newkub/tsx-run) | fix: hand off to Node for solid-refresh HMR, spawn browse... | 2 weeks ago |
+| [`cf48c58`](https://github.com/newkub/newkub/commit/cf48c58410400250e421addcb30a61b59b3d1326) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 1 day ago |
+| [`2deab4a`](https://github.com/newkub/dotfiles/commit/2deab4ab7e85cfe7686efb722097aa50ef9b443e) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited ~/.claude/CLAUDE.md, ~/.codex/AGENTS.md, amp/AGENT... | 1 day ago |
 | [`eac2fe5`](https://github.com/newkub/gen-password/commit/eac2fe5fc0dc6e7ebbd3e8ff91f9ea0176e035c4) | [newkub/gen-password](https://github.com/newkub/gen-password) | feat: lottery-style reel animation, monochrome rolling st... | 2 weeks ago |
 | [`6dda02a`](https://github.com/newkub/cloud/commit/6dda02af3b49169a01332d62c16505dcad39d3d2) | [newkub/cloud](https://github.com/newkub/cloud) | chore: update paths after drive D regroup | 3 weeks ago |
-| [`322f218`](https://github.com/newkub/slides/commit/322f218503cf5014475a11176cf5790c5afa95ea) | [newkub/slides](https://github.com/newkub/slides) | chore: commit pending changes | 3 weeks ago |
-| [`6b85ad0`](https://github.com/newkub/github-ship-bots/commit/6b85ad03afaeb68b06ace7ba6e95f87241d2dfc0) | [newkub/github-ship-bots](https://github.com/newkub/github-ship-bots) | chore: commit pending changes | 3 weeks ago |
 | [`8228b24`](https://github.com/newkub/open-files-in-web/commit/8228b24b9fc4db7e3fe60ef38231ae7c0bd2430b) | [newkub/open-files-in-web](https://github.com/newkub/open-files-in-web) | chore(tooling): switch typecheck to bun check and fix Sol... | 1 month ago |
 | [`2bbbc6e`](https://github.com/newkub/create-github-pr/commit/2bbbc6e93d7f166d393df6592a9956b397367228) | [newkub/create-github-pr](https://github.com/newkub/create-github-pr) | chore: drop stale skill references | 2 months ago |
 | [`c3d0282`](https://github.com/newkub/nvim/commit/c3d0282d28fed85bd65bd037e96ea17c18696662) | [newkub/nvim](https://github.com/newkub/nvim) | feat: remove GitHub Copilot plugin and mappings | 9 months ago |
