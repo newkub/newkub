@@ -5,8 +5,8 @@
 <!-- START COMMIT LIST -->
 | Commit | Repository | Message | Time |
 |:-------|:-----------|:--------|-----:|
-| [`6bfcae9`](https://github.com/newkub/dotfiles/commit/6bfcae905119f36c5db76b610f1428039ed08182) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited C:\Users\Veerapong\.config\mise\config.toml, ~/App... | 15 hours ago |
-| [`af81ebf`](https://github.com/newkub/newkub/commit/af81ebf637dffea3313e26a0f89e10ed8c7348a5) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 1 day ago |
+| [`5d8a3d1`](https://github.com/newkub/dotfiles/commit/5d8a3d11904787bb63557750cd04299a42ba3f2e) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited C:\Users\Veerapong\.config\mise\config.toml, ~/.cl... | 29 minutes ago |
+| [`6482360`](https://github.com/newkub/newkub/commit/6482360ac27f463a40d937faf2324bdbd55050c4) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 8 hours ago |
 | [`eac2fe5`](https://github.com/newkub/gen-password/commit/eac2fe5fc0dc6e7ebbd3e8ff91f9ea0176e035c4) | [newkub/gen-password](https://github.com/newkub/gen-password) | feat: lottery-style reel animation, monochrome rolling st... | 3 weeks ago |
 | [`6dda02a`](https://github.com/newkub/cloud/commit/6dda02af3b49169a01332d62c16505dcad39d3d2) | [newkub/cloud](https://github.com/newkub/cloud) | chore: update paths after drive D regroup | 3 weeks ago |
 | [`8228b24`](https://github.com/newkub/open-files-in-web/commit/8228b24b9fc4db7e3fe60ef38231ae7c0bd2430b) | [newkub/open-files-in-web](https://github.com/newkub/open-files-in-web) | chore(tooling): switch typecheck to bun check and fix Sol... | 1 month ago |
