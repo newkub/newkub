@@ -5,9 +5,9 @@
 <!-- START COMMIT LIST -->
 | Commit | Repository | Message | Time |
 |:-------|:-----------|:--------|-----:|
-| [`a80daf9`](https://github.com/newkub/deploy-self/commit/a80daf9077ff5e34a811522e27a0ea4032f7d559) | [newkub/deploy-self](https://github.com/newkub/deploy-self) | feat: deploy-self — local-first self-hosted app deployer | 21 minutes ago |
-| [`f06783f`](https://github.com/newkub/newkub/commit/f06783f9e8c05d6a0af3e82ca4d5e82b2e74ee61) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 5 hours ago |
-| [`5d8a3d1`](https://github.com/newkub/dotfiles/commit/5d8a3d11904787bb63557750cd04299a42ba3f2e) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited C:\Users\Veerapong\.config\mise\config.toml, ~/.cl... | 14 hours ago |
+| [`e28c7ee`](https://github.com/newkub/deploy-self/commit/e28c7eef3d4a1668378e44ccf7ab7cc5bd00df1f) | [newkub/deploy-self](https://github.com/newkub/deploy-self) | feat: source deploys (local/git/image), real routes, Vite... | 53 minutes ago |
+| [`fbe4a89`](https://github.com/newkub/newkub/commit/fbe4a89889f55e4aa2eff7143ffab4a5597ae11c) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 9 hours ago |
+| [`5d8a3d1`](https://github.com/newkub/dotfiles/commit/5d8a3d11904787bb63557750cd04299a42ba3f2e) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited C:\Users\Veerapong\.config\mise\config.toml, ~/.cl... | 1 day ago |
 | [`eac2fe5`](https://github.com/newkub/gen-password/commit/eac2fe5fc0dc6e7ebbd3e8ff91f9ea0176e035c4) | [newkub/gen-password](https://github.com/newkub/gen-password) | feat: lottery-style reel animation, monochrome rolling st... | 3 weeks ago |
 | [`6dda02a`](https://github.com/newkub/cloud/commit/6dda02af3b49169a01332d62c16505dcad39d3d2) | [newkub/cloud](https://github.com/newkub/cloud) | chore: update paths after drive D regroup | 3 weeks ago |
 | [`8228b24`](https://github.com/newkub/open-files-in-web/commit/8228b24b9fc4db7e3fe60ef38231ae7c0bd2430b) | [newkub/open-files-in-web](https://github.com/newkub/open-files-in-web) | chore(tooling): switch typecheck to bun check and fix Sol... | 1 month ago |
