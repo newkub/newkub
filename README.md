@@ -5,9 +5,9 @@
 <!-- START COMMIT LIST -->
 | Commit | Repository | Message | Time |
 |:-------|:-----------|:--------|-----:|
-| [`8731e6c`](https://github.com/newkub/deploy-self/commit/8731e6cfa886fbec7a2f2f3c50fb8ff1a23c1ca3) | [newkub/deploy-self](https://github.com/newkub/deploy-self) | fix: reliable container runtime detection + podman compos... | 6 hours ago |
-| [`46e2820`](https://github.com/newkub/dotfiles/commit/46e2820e65550e91423a6af936ca2966907f2760) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited ~/AppData/Local/Packages/Microsoft.WindowsTerminal... | 8 hours ago |
-| [`4fa92a7`](https://github.com/newkub/newkub/commit/4fa92a7cbb0a9ed05f7b29d377b95961d079b573) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 8 hours ago |
+| [`fc1a0eb`](https://github.com/newkub/web-computer/commit/fc1a0eb522e439171acf57f86cc1fe64c0d8c738) | [newkub/web-computer](https://github.com/newkub/web-computer) | docs: point README at renamed repo newkub/web-computer | 1 hour ago |
+| [`70a91df`](https://github.com/newkub/newkub/commit/70a91df463929234dafdf6a1b7d236769861362e) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 5 hours ago |
+| [`46e2820`](https://github.com/newkub/dotfiles/commit/46e2820e65550e91423a6af936ca2966907f2760) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited ~/AppData/Local/Packages/Microsoft.WindowsTerminal... | 13 hours ago |
 | [`eac2fe5`](https://github.com/newkub/gen-password/commit/eac2fe5fc0dc6e7ebbd3e8ff91f9ea0176e035c4) | [newkub/gen-password](https://github.com/newkub/gen-password) | feat: lottery-style reel animation, monochrome rolling st... | 3 weeks ago |
 | [`6dda02a`](https://github.com/newkub/cloud/commit/6dda02af3b49169a01332d62c16505dcad39d3d2) | [newkub/cloud](https://github.com/newkub/cloud) | chore: update paths after drive D regroup | 3 weeks ago |
 | [`8228b24`](https://github.com/newkub/open-files-in-web/commit/8228b24b9fc4db7e3fe60ef38231ae7c0bd2430b) | [newkub/open-files-in-web](https://github.com/newkub/open-files-in-web) | chore(tooling): switch typecheck to bun check and fix Sol... | 1 month ago |
