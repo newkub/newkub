@@ -5,9 +5,9 @@
 <!-- START COMMIT LIST -->
 | Commit | Repository | Message | Time |
 |:-------|:-----------|:--------|-----:|
-| [`1d261d9`](https://github.com/newkub/dotfiles/commit/1d261d9ec1729b0d24162a6bdc349d670d9eeb68) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited containers/podman/machine/wsl/podman-machine-defau... | 7 hours ago |
-| [`5fbf45c`](https://github.com/newkub/newkub/commit/5fbf45c5ac3b7f438584ac7c27e3296da20d9e48) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 8 hours ago |
-| [`8716aec`](https://github.com/newkub/web-computer/commit/8716aec80901706efc19502a5809c6df70e671c7) | [newkub/web-computer](https://github.com/newkub/web-computer) | feat: mini scheduler, notification center, cheatsheet, lo... | 17 hours ago |
+| [`2cf1bce`](https://github.com/newkub/newkub/commit/2cf1bcedc255ebbb903da5936c520bf999120f14) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 5 hours ago |
+| [`1d261d9`](https://github.com/newkub/dotfiles/commit/1d261d9ec1729b0d24162a6bdc349d670d9eeb68) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited containers/podman/machine/wsl/podman-machine-defau... | 13 hours ago |
+| [`8716aec`](https://github.com/newkub/web-computer/commit/8716aec80901706efc19502a5809c6df70e671c7) | [newkub/web-computer](https://github.com/newkub/web-computer) | feat: mini scheduler, notification center, cheatsheet, lo... | 23 hours ago |
 | [`eac2fe5`](https://github.com/newkub/gen-password/commit/eac2fe5fc0dc6e7ebbd3e8ff91f9ea0176e035c4) | [newkub/gen-password](https://github.com/newkub/gen-password) | feat: lottery-style reel animation, monochrome rolling st... | 3 weeks ago |
 | [`6dda02a`](https://github.com/newkub/cloud/commit/6dda02af3b49169a01332d62c16505dcad39d3d2) | [newkub/cloud](https://github.com/newkub/cloud) | chore: update paths after drive D regroup | 3 weeks ago |
 | [`8228b24`](https://github.com/newkub/open-files-in-web/commit/8228b24b9fc4db7e3fe60ef38231ae7c0bd2430b) | [newkub/open-files-in-web](https://github.com/newkub/open-files-in-web) | chore(tooling): switch typecheck to bun check and fix Sol... | 1 month ago |
