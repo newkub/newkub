@@ -5,8 +5,8 @@
 <!-- START COMMIT LIST -->
 | Commit | Repository | Message | Time |
 |:-------|:-----------|:--------|-----:|
-| [`cb5a4b2`](https://github.com/newkub/newkub/commit/cb5a4b231d9ae33e843e3a25a18768991c704a80) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 13 hours ago |
-| [`9f9c343`](https://github.com/newkub/dotfiles/commit/9f9c343f74b9ae341d9159c3752260d89d6327c4) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited ~/AppData/Local/Packages/Microsoft.WindowsTerminal... | 14 hours ago |
+| [`0c25c71`](https://github.com/newkub/newkub/commit/0c25c7110a67621815d362e7285cb69451b09926) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 12 hours ago |
+| [`9f9c343`](https://github.com/newkub/dotfiles/commit/9f9c343f74b9ae341d9159c3752260d89d6327c4) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited ~/AppData/Local/Packages/Microsoft.WindowsTerminal... | 1 day ago |
 | [`8716aec`](https://github.com/newkub/web-computer/commit/8716aec80901706efc19502a5809c6df70e671c7) | [newkub/web-computer](https://github.com/newkub/web-computer) | feat: mini scheduler, notification center, cheatsheet, lo... | 2 days ago |
 | [`eac2fe5`](https://github.com/newkub/gen-password/commit/eac2fe5fc0dc6e7ebbd3e8ff91f9ea0176e035c4) | [newkub/gen-password](https://github.com/newkub/gen-password) | feat: lottery-style reel animation, monochrome rolling st... | 3 weeks ago |
 | [`8228b24`](https://github.com/newkub/open-files-in-web/commit/8228b24b9fc4db7e3fe60ef38231ae7c0bd2430b) | [newkub/open-files-in-web](https://github.com/newkub/open-files-in-web) | chore(tooling): switch typecheck to bun check and fix Sol... | 1 month ago |
