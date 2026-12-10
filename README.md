@@ -5,10 +5,10 @@
 <!-- START COMMIT LIST -->
 | Commit | Repository | Message | Time |
 |:-------|:-----------|:--------|-----:|
-| [`cc00e7c`](https://github.com/newkub/web-computer/commit/cc00e7cadaa46d1f1bf12038e69a2848cce4e3c8) | [newkub/web-computer](https://github.com/newkub/web-computer) | feat: PowerToys-style tabs, UX consistency sweep, landing... | 1 hour ago |
-| [`b214be5`](https://github.com/wrikka/create-bio-dev/commit/b214be55504b5d15cc0fee2dd3dea7c92315b9f0) | [wrikka/create-bio-dev](https://github.com/wrikka/create-bio-dev) | chore: drop accidentally committed pack tarball | 11 hours ago |
-| [`420c163`](https://github.com/newkub/newkub/commit/420c163fa63a6391b5357650bc108e19c12f17f7) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 14 hours ago |
-| [`9f9c343`](https://github.com/newkub/dotfiles/commit/9f9c343f74b9ae341d9159c3752260d89d6327c4) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited ~/AppData/Local/Packages/Microsoft.WindowsTerminal... | 2 days ago |
+| [`3330a40`](https://github.com/newkub/dotfiles/commit/3330a40d6f01fb7baf0ca40a7b5d9b486b2fcfef) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited ~/.claude/CLAUDE.md, ~/.codex/AGENTS.md, amp/AGENT... | 9 hours ago |
+| [`0c6d9f3`](https://github.com/newkub/web-computer/commit/0c6d9f37338a3f64aac6c320efed349b0acb45f1) | [newkub/web-computer](https://github.com/newkub/web-computer) | Landing UX/a11y fixes + README refresh | 16 hours ago |
+| [`1211b64`](https://github.com/newkub/newkub/commit/1211b643c2105d3da95fcc82742e9b43b5516102) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 17 hours ago |
+| [`b214be5`](https://github.com/wrikka/create-bio-dev/commit/b214be55504b5d15cc0fee2dd3dea7c92315b9f0) | [wrikka/create-bio-dev](https://github.com/wrikka/create-bio-dev) | chore: drop accidentally committed pack tarball | 1 day ago |
 | [`eac2fe5`](https://github.com/newkub/gen-password/commit/eac2fe5fc0dc6e7ebbd3e8ff91f9ea0176e035c4) | [newkub/gen-password](https://github.com/newkub/gen-password) | feat: lottery-style reel animation, monochrome rolling st... | 3 weeks ago |
 | [`8228b24`](https://github.com/newkub/open-files-in-web/commit/8228b24b9fc4db7e3fe60ef38231ae7c0bd2430b) | [newkub/open-files-in-web](https://github.com/newkub/open-files-in-web) | chore(tooling): switch typecheck to bun check and fix Sol... | 1 month ago |
 | [`2bbbc6e`](https://github.com/newkub/create-github-pr/commit/2bbbc6e93d7f166d393df6592a9956b397367228) | [newkub/create-github-pr](https://github.com/newkub/create-github-pr) | chore: drop stale skill references | 2 months ago |
