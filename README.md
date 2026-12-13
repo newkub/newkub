@@ -5,11 +5,11 @@
 <!-- START COMMIT LIST -->
 | Commit | Repository | Message | Time |
 |:-------|:-----------|:--------|-----:|
-| [`58047fa`](https://github.com/newkub/newkub/commit/58047fa3c71c1988605e07b31d3bbc1c97cb8619) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 16 hours ago |
-| [`b0b2fb8`](https://github.com/newkub/dotfiles/commit/b0b2fb8e549063e9a43757ba46e4437646158d2c) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited ~/AppData/Local/Packages/Microsoft.WindowsTerminal... | 1 day ago |
-| [`0c6d9f3`](https://github.com/newkub/web-computer/commit/0c6d9f37338a3f64aac6c320efed349b0acb45f1) | [newkub/web-computer](https://github.com/newkub/web-computer) | Landing UX/a11y fixes + README refresh | 2 days ago |
-| [`b214be5`](https://github.com/wrikka/create-bio-dev/commit/b214be55504b5d15cc0fee2dd3dea7c92315b9f0) | [wrikka/create-bio-dev](https://github.com/wrikka/create-bio-dev) | chore: drop accidentally committed pack tarball | 3 days ago |
-| [`eac2fe5`](https://github.com/newkub/gen-password/commit/eac2fe5fc0dc6e7ebbd3e8ff91f9ea0176e035c4) | [newkub/gen-password](https://github.com/newkub/gen-password) | feat: lottery-style reel animation, monochrome rolling st... | 4 weeks ago |
+| [`f6c648a`](https://github.com/newkub/dotfiles/commit/f6c648a4ccff189fa4f301500b5fe7b9ff2dd0a5) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | docs(readme): full scaffold v2 — Contents, Status, N/A se... | 45 seconds ago |
+| [`33beff3`](https://github.com/newkub/web-computer/commit/33beff32020889065af9dd7a67b34516d5c70f0f) | [newkub/web-computer](https://github.com/newkub/web-computer) | docs(readme): scaffold-conform README — canon sections, v... | 18 minutes ago |
+| [`ac92f72`](https://github.com/newkub/gen-password/commit/ac92f723e9079212e49f1a9342f8f4d8246f2c92) | [newkub/gen-password](https://github.com/newkub/gen-password) | docs(readme): conform to scaffold | 21 minutes ago |
+| [`4372e82`](https://github.com/wrikka/create-bio-dev/commit/4372e823298cf073dae9cf31a92c3d34ee398918) | [wrikka/create-bio-dev](https://github.com/wrikka/create-bio-dev) | docs(readme): scaffold README to update-readme-md contract | 23 minutes ago |
+| [`f76e8c4`](https://github.com/newkub/newkub/commit/f76e8c451571166d95e775a39b0942997738f72d) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 12 hours ago |
 | [`8228b24`](https://github.com/newkub/open-files-in-web/commit/8228b24b9fc4db7e3fe60ef38231ae7c0bd2430b) | [newkub/open-files-in-web](https://github.com/newkub/open-files-in-web) | chore(tooling): switch typecheck to bun check and fix Sol... | 1 month ago |
 | [`2bbbc6e`](https://github.com/newkub/create-github-pr/commit/2bbbc6e93d7f166d393df6592a9956b397367228) | [newkub/create-github-pr](https://github.com/newkub/create-github-pr) | chore: drop stale skill references | 2 months ago |
 | [`c3d0282`](https://github.com/newkub/nvim/commit/c3d0282d28fed85bd65bd037e96ea17c18696662) | [newkub/nvim](https://github.com/newkub/nvim) | feat: remove GitHub Copilot plugin and mappings | 9 months ago |
