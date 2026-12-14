@@ -5,14 +5,16 @@
 <!-- START COMMIT LIST -->
 | Commit | Repository | Message | Time |
 |:-------|:-----------|:--------|-----:|
-| [`293e907`](https://github.com/newkub/dotfiles/commit/293e9073c93f2b6de5da4bb2bfff0a3d0aa316b4) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | docs(readme): What before Goal in Dimension table — match... | 14 hours ago |
-| [`e19a5c2`](https://github.com/newkub/newkub/commit/e19a5c282e1ab2c1fd3b3147c9b3759460999532) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 15 hours ago |
-| [`33beff3`](https://github.com/newkub/web-computer/commit/33beff32020889065af9dd7a67b34516d5c70f0f) | [newkub/web-computer](https://github.com/newkub/web-computer) | docs(readme): scaffold-conform README — canon sections, v... | 16 hours ago |
-| [`ac92f72`](https://github.com/newkub/gen-password/commit/ac92f723e9079212e49f1a9342f8f4d8246f2c92) | [newkub/gen-password](https://github.com/newkub/gen-password) | docs(readme): conform to scaffold | 16 hours ago |
-| [`4372e82`](https://github.com/wrikka/create-bio-dev/commit/4372e823298cf073dae9cf31a92c3d34ee398918) | [wrikka/create-bio-dev](https://github.com/wrikka/create-bio-dev) | docs(readme): scaffold README to update-readme-md contract | 16 hours ago |
-| [`8228b24`](https://github.com/newkub/open-files-in-web/commit/8228b24b9fc4db7e3fe60ef38231ae7c0bd2430b) | [newkub/open-files-in-web](https://github.com/newkub/open-files-in-web) | chore(tooling): switch typecheck to bun check and fix Sol... | 1 month ago |
-| [`2bbbc6e`](https://github.com/newkub/create-github-pr/commit/2bbbc6e93d7f166d393df6592a9956b397367228) | [newkub/create-github-pr](https://github.com/newkub/create-github-pr) | chore: drop stale skill references | 2 months ago |
-| [`c3d0282`](https://github.com/newkub/nvim/commit/c3d0282d28fed85bd65bd037e96ea17c18696662) | [newkub/nvim](https://github.com/newkub/nvim) | feat: remove GitHub Copilot plugin and mappings | 9 months ago |
+| [`4f91bd5`](https://github.com/newkub/newkub/commit/4f91bd5ed10019e79ee1b459201b19a64685e712) | [newkub/newkub](https://github.com/newkub/newkub) | chore: commit pending changes | 1 hour ago |
+| [`8617304`](https://github.com/newkub/dotfiles/commit/861730406951cc75e876079a3222b9419b644089) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | chore: commit pending changes | 1 hour ago |
+| [`dd178ec`](https://github.com/newkub/gen-password/commit/dd178ec8183062ae7961dd05244389349e727e06) | [newkub/gen-password](https://github.com/newkub/gen-password) | chore: commit pending changes | 1 hour ago |
+| [`6033157`](https://github.com/newkub/web-computer/commit/6033157707f75f6de1b914c5cc81daa469fca427) | [newkub/web-computer](https://github.com/newkub/web-computer) | chore: commit pending changes | 1 hour ago |
+| [`6aa0ca5`](https://github.com/newkub/command-palette/commit/6aa0ca5310a067429a36b11de45319595aa88629) | [newkub/command-palette](https://github.com/newkub/command-palette) | fix: Storage.getItem API + nsh build script + gitignore | 3 hours ago |
+| [`3048ee3`](https://github.com/newkub/files/commit/3048ee361f424e636c54cf171b6be9c477458341) | [newkub/files](https://github.com/newkub/files) | docs(agents): drop stale broken-path-dep notes — rs-lib d... | 6 hours ago |
+| [`3ef0286`](https://github.com/newkub/git/commit/3ef02862e86a68d6dac54c7d68a2a1760a6d66ef) | [newkub/git](https://github.com/newkub/git) | docs(agents): drop stale broken-path-dep notes — rs-lib d... | 6 hours ago |
+| [`0affdaf`](https://github.com/newkub/program/commit/0affdaf0c5f150e969eee39b7637836e01fddeb3) | [newkub/program](https://github.com/newkub/program) | feat(mcp): stdio MCP server (<bin> mcp, JSON-RPC 2.0) | 6 hours ago |
+| [`9335f10`](https://github.com/newkub/tasks/commit/9335f106eea7f8e9ec65a6e837d40cc56bf87644) | [newkub/tasks](https://github.com/newkub/tasks) | feat(mcp): stdio MCP server (<bin> mcp, JSON-RPC 2.0) | 6 hours ago |
+| [`454367c`](https://github.com/newkub/agents/commit/454367c3da77feb9c4f3bf0730ff4941508a614a) | [newkub/agents](https://github.com/newkub/agents) | feat(mcp): stdio MCP server (<bin> mcp, JSON-RPC 2.0) | 6 hours ago |
 <!-- END COMMIT LIST -->
 
 ### Tech Stack
