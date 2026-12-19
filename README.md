@@ -5,13 +5,13 @@
 <!-- START COMMIT LIST -->
 | Commit | Repository | Message | Time |
 |:-------|:-----------|:--------|-----:|
-| [`8222cb3`](https://github.com/newkub/newkub/commit/8222cb354508739894a2b9f6900d6b94300c960c) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 4 hours ago |
+| [`047a62c`](https://github.com/newkub/newkub/commit/047a62cc5b6a0c21b60ce699a723167781e3b0b9) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 3 hours ago |
 | [`755a19e`](https://github.com/newkub/files/commit/755a19e0f6a6e40a8f034707081b7e9bea3aa746) | [newkub/files](https://github.com/newkub/files) | test(nsh-files): move App.test.tsx under tests/ | 3 days ago |
 | [`3ce1eb2`](https://github.com/newkub/tasks/commit/3ce1eb28fc3745fd698c558d9b998223a8985d89) | [newkub/tasks](https://github.com/newkub/tasks) | refactor(ui): split runner act handlers — http/fs/memory ... | 3 days ago |
 | [`8617304`](https://github.com/newkub/dotfiles/commit/861730406951cc75e876079a3222b9419b644089) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | chore: commit pending changes | 4 days ago |
 | [`dd178ec`](https://github.com/newkub/gen-password/commit/dd178ec8183062ae7961dd05244389349e727e06) | [newkub/gen-password](https://github.com/newkub/gen-password) | chore: commit pending changes | 4 days ago |
 | [`6033157`](https://github.com/newkub/web-computer/commit/6033157707f75f6de1b914c5cc81daa469fca427) | [newkub/web-computer](https://github.com/newkub/web-computer) | chore: commit pending changes | 4 days ago |
-| [`6aa0ca5`](https://github.com/newkub/command-palette/commit/6aa0ca5310a067429a36b11de45319595aa88629) | [newkub/command-palette](https://github.com/newkub/command-palette) | fix: Storage.getItem API + nsh build script + gitignore | 4 days ago |
+| [`6aa0ca5`](https://github.com/newkub/command-palette/commit/6aa0ca5310a067429a36b11de45319595aa88629) | [newkub/command-palette](https://github.com/newkub/command-palette) | fix: Storage.getItem API + nsh build script + gitignore | 5 days ago |
 | [`3ef0286`](https://github.com/newkub/git/commit/3ef02862e86a68d6dac54c7d68a2a1760a6d66ef) | [newkub/git](https://github.com/newkub/git) | docs(agents): drop stale broken-path-dep notes — rs-lib d... | 5 days ago |
 | [`0affdaf`](https://github.com/newkub/program/commit/0affdaf0c5f150e969eee39b7637836e01fddeb3) | [newkub/program](https://github.com/newkub/program) | feat(mcp): stdio MCP server (<bin> mcp, JSON-RPC 2.0) | 5 days ago |
 | [`454367c`](https://github.com/newkub/agents/commit/454367c3da77feb9c4f3bf0730ff4941508a614a) | [newkub/agents](https://github.com/newkub/agents) | feat(mcp): stdio MCP server (<bin> mcp, JSON-RPC 2.0) | 5 days ago |
