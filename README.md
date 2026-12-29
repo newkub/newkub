@@ -5,8 +5,8 @@
 <!-- START COMMIT LIST -->
 | Commit | Repository | Message | Time |
 |:-------|:-----------|:--------|-----:|
-| [`baa9dfb`](https://github.com/newkub/newkub/commit/baa9dfb2f5cf46bdcf1efc671e73379bae59b14d) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 8 hours ago |
-| [`7287adb`](https://github.com/newkub/dotfiles/commit/7287adbc10e615f8343bac8742a8e3273bbddc9e) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited scoop/config.json | 20 hours ago |
+| [`2814610`](https://github.com/newkub/dotfiles/commit/281461051f66e2dd0a1dabb3a2ed119cb24edf68) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited ~/AppData/Local/Packages/Microsoft.WindowsTerminal... | 4 hours ago |
+| [`7dec3ed`](https://github.com/newkub/newkub/commit/7dec3ed103cce5e9cf0cc1cf1d6e3e3b8f07e699) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 8 hours ago |
 | [`755a19e`](https://github.com/newkub/files/commit/755a19e0f6a6e40a8f034707081b7e9bea3aa746) | [newkub/files](https://github.com/newkub/files) | test(nsh-files): move App.test.tsx under tests/ | 1 week ago |
 | [`3ce1eb2`](https://github.com/newkub/tasks/commit/3ce1eb28fc3745fd698c558d9b998223a8985d89) | [newkub/tasks](https://github.com/newkub/tasks) | refactor(ui): split runner act handlers — http/fs/memory ... | 1 week ago |
 | [`dd178ec`](https://github.com/newkub/gen-password/commit/dd178ec8183062ae7961dd05244389349e727e06) | [newkub/gen-password](https://github.com/newkub/gen-password) | chore: commit pending changes | 2 weeks ago |
