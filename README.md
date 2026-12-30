@@ -5,10 +5,10 @@
 <!-- START COMMIT LIST -->
 | Commit | Repository | Message | Time |
 |:-------|:-----------|:--------|-----:|
-| [`2814610`](https://github.com/newkub/dotfiles/commit/281461051f66e2dd0a1dabb3a2ed119cb24edf68) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited ~/AppData/Local/Packages/Microsoft.WindowsTerminal... | 4 hours ago |
-| [`7dec3ed`](https://github.com/newkub/newkub/commit/7dec3ed103cce5e9cf0cc1cf1d6e3e3b8f07e699) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 8 hours ago |
-| [`755a19e`](https://github.com/newkub/files/commit/755a19e0f6a6e40a8f034707081b7e9bea3aa746) | [newkub/files](https://github.com/newkub/files) | test(nsh-files): move App.test.tsx under tests/ | 1 week ago |
-| [`3ce1eb2`](https://github.com/newkub/tasks/commit/3ce1eb28fc3745fd698c558d9b998223a8985d89) | [newkub/tasks](https://github.com/newkub/tasks) | refactor(ui): split runner act handlers — http/fs/memory ... | 1 week ago |
+| [`7c4e470`](https://github.com/newkub/newkub/commit/7c4e47087a8eab6d69d02a2a585dbf1f29d8a7d9) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 5 hours ago |
+| [`2814610`](https://github.com/newkub/dotfiles/commit/281461051f66e2dd0a1dabb3a2ed119cb24edf68) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited ~/AppData/Local/Packages/Microsoft.WindowsTerminal... | 10 hours ago |
+| [`755a19e`](https://github.com/newkub/files/commit/755a19e0f6a6e40a8f034707081b7e9bea3aa746) | [newkub/files](https://github.com/newkub/files) | test(nsh-files): move App.test.tsx under tests/ | 2 weeks ago |
+| [`3ce1eb2`](https://github.com/newkub/tasks/commit/3ce1eb28fc3745fd698c558d9b998223a8985d89) | [newkub/tasks](https://github.com/newkub/tasks) | refactor(ui): split runner act handlers — http/fs/memory ... | 2 weeks ago |
 | [`dd178ec`](https://github.com/newkub/gen-password/commit/dd178ec8183062ae7961dd05244389349e727e06) | [newkub/gen-password](https://github.com/newkub/gen-password) | chore: commit pending changes | 2 weeks ago |
 | [`6033157`](https://github.com/newkub/web-computer/commit/6033157707f75f6de1b914c5cc81daa469fca427) | [newkub/web-computer](https://github.com/newkub/web-computer) | chore: commit pending changes | 2 weeks ago |
 | [`6aa0ca5`](https://github.com/newkub/command-palette/commit/6aa0ca5310a067429a36b11de45319595aa88629) | [newkub/command-palette](https://github.com/newkub/command-palette) | fix: Storage.getItem API + nsh build script + gitignore | 2 weeks ago |
