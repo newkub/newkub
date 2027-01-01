@@ -5,9 +5,9 @@
 <!-- START COMMIT LIST -->
 | Commit | Repository | Message | Time |
 |:-------|:-----------|:--------|-----:|
-| [`cfad0ba`](https://github.com/newkub/web-computer/commit/cfad0baf9b1385d830606f3836528dae898da8eb) | [newkub/web-computer](https://github.com/newkub/web-computer) | feat: ux overhaul — sidebar chat panel, context menus, ca... | 6 hours ago |
-| [`d55d8d4`](https://github.com/newkub/newkub/commit/d55d8d46dfe9d589b1eed23a123135111c04b16d) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 7 hours ago |
-| [`c1f5966`](https://github.com/newkub/dotfiles/commit/c1f5966bd59b4047ce6a270935ca8201b39bdf83) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited C:\Users\Veerapong\.config\mise\config.toml, ~/.co... | 17 hours ago |
+| [`e5526e3`](https://github.com/newkub/newkub/commit/e5526e39e7fb251925755fca0b38ee348f909dad) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 8 hours ago |
+| [`cfad0ba`](https://github.com/newkub/web-computer/commit/cfad0baf9b1385d830606f3836528dae898da8eb) | [newkub/web-computer](https://github.com/newkub/web-computer) | feat: ux overhaul — sidebar chat panel, context menus, ca... | 15 hours ago |
+| [`c1f5966`](https://github.com/newkub/dotfiles/commit/c1f5966bd59b4047ce6a270935ca8201b39bdf83) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited C:\Users\Veerapong\.config\mise\config.toml, ~/.co... | 1 day ago |
 | [`755a19e`](https://github.com/newkub/files/commit/755a19e0f6a6e40a8f034707081b7e9bea3aa746) | [newkub/files](https://github.com/newkub/files) | test(nsh-files): move App.test.tsx under tests/ | 2 weeks ago |
 | [`3ce1eb2`](https://github.com/newkub/tasks/commit/3ce1eb28fc3745fd698c558d9b998223a8985d89) | [newkub/tasks](https://github.com/newkub/tasks) | refactor(ui): split runner act handlers — http/fs/memory ... | 2 weeks ago |
 | [`dd178ec`](https://github.com/newkub/gen-password/commit/dd178ec8183062ae7961dd05244389349e727e06) | [newkub/gen-password](https://github.com/newkub/gen-password) | chore: commit pending changes | 2 weeks ago |
