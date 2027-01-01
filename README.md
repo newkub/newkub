@@ -5,8 +5,8 @@
 <!-- START COMMIT LIST -->
 | Commit | Repository | Message | Time |
 |:-------|:-----------|:--------|-----:|
-| [`c1f5966`](https://github.com/newkub/dotfiles/commit/c1f5966bd59b4047ce6a270935ca8201b39bdf83) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited C:\Users\Veerapong\.config\mise\config.toml, ~/.co... | 4 hours ago |
-| [`099d311`](https://github.com/newkub/newkub/commit/099d311de7adc3993ccd6ce98b4fa7783c3bfb81) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 8 hours ago |
+| [`a03a934`](https://github.com/newkub/newkub/commit/a03a934a3e0a5ad46e6df728be9c422ca070ffe8) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 5 hours ago |
+| [`c1f5966`](https://github.com/newkub/dotfiles/commit/c1f5966bd59b4047ce6a270935ca8201b39bdf83) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited C:\Users\Veerapong\.config\mise\config.toml, ~/.co... | 10 hours ago |
 | [`755a19e`](https://github.com/newkub/files/commit/755a19e0f6a6e40a8f034707081b7e9bea3aa746) | [newkub/files](https://github.com/newkub/files) | test(nsh-files): move App.test.tsx under tests/ | 2 weeks ago |
 | [`3ce1eb2`](https://github.com/newkub/tasks/commit/3ce1eb28fc3745fd698c558d9b998223a8985d89) | [newkub/tasks](https://github.com/newkub/tasks) | refactor(ui): split runner act handlers — http/fs/memory ... | 2 weeks ago |
 | [`dd178ec`](https://github.com/newkub/gen-password/commit/dd178ec8183062ae7961dd05244389349e727e06) | [newkub/gen-password](https://github.com/newkub/gen-password) | chore: commit pending changes | 2 weeks ago |
