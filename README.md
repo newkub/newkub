@@ -5,9 +5,9 @@
 <!-- START COMMIT LIST -->
 | Commit | Repository | Message | Time |
 |:-------|:-----------|:--------|-----:|
-| [`4c271af`](https://github.com/newkub/newkub/commit/4c271af4f59800badd3aa84bd916f13f3eb62f4d) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 4 hours ago |
-| [`9b86926`](https://github.com/newkub/web-computer/commit/9b869264832456632fe9414daba581e435bf6db2) | [newkub/web-computer](https://github.com/newkub/web-computer) | feat: desktop tray app, TUI and mc CLI surfaces | 8 hours ago |
-| [`21292d7`](https://github.com/newkub/dotfiles/commit/21292d7e8f2a827b53932917d5334c6771dca2c3) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited C:\Users\Veerapong\.config\mise\config.toml, ~/.co... | 9 hours ago |
+| [`96341d4`](https://github.com/newkub/newkub/commit/96341d49a73ff129fd13e5f6aa7700e5b094a57b) | [newkub/newkub](https://github.com/newkub/newkub) | chore: auto-update latest commits | 8 hours ago |
+| [`9b86926`](https://github.com/newkub/web-computer/commit/9b869264832456632fe9414daba581e435bf6db2) | [newkub/web-computer](https://github.com/newkub/web-computer) | feat: desktop tray app, TUI and mc CLI surfaces | 16 hours ago |
+| [`21292d7`](https://github.com/newkub/dotfiles/commit/21292d7e8f2a827b53932917d5334c6771dca2c3) | [newkub/dotfiles](https://github.com/newkub/dotfiles) | edited C:\Users\Veerapong\.config\mise\config.toml, ~/.co... | 17 hours ago |
 | [`755a19e`](https://github.com/newkub/files/commit/755a19e0f6a6e40a8f034707081b7e9bea3aa746) | [newkub/files](https://github.com/newkub/files) | test(nsh-files): move App.test.tsx under tests/ | 2 weeks ago |
 | [`3ce1eb2`](https://github.com/newkub/tasks/commit/3ce1eb28fc3745fd698c558d9b998223a8985d89) | [newkub/tasks](https://github.com/newkub/tasks) | refactor(ui): split runner act handlers — http/fs/memory ... | 2 weeks ago |
 | [`dd178ec`](https://github.com/newkub/gen-password/commit/dd178ec8183062ae7961dd05244389349e727e06) | [newkub/gen-password](https://github.com/newkub/gen-password) | chore: commit pending changes | 2 weeks ago |
